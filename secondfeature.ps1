@@ -1,0 +1,1 @@
+Get-MailboxStatistics -identity "<mailbox_identity>"
